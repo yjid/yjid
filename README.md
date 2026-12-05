@@ -1,18 +1,17 @@
-### Yash Jangid
+# Yash Jangid
 
-Software engineer. I build tools, backend systems, and AI.
+Software engineer. I ship fast and delete faster.
 
-**Now:** building [Captos](https://captos.pro), an AI video editor.
+**Now:** [Captos](https://captos.pro), an AI video editor. Everything else is a side quest.
 
-**Before:** [Kensaku](https://github.com/yjid/kensaku) (2K+ stars, 25K+ downloads), [AirDelivery](https://airdelivery.site) (300K+ users), [Cobbic](https://yashjangid.dev/blog/i-shut-cobbic-down) (10K+ users, shut down on purpose).
+**Shipped:**
+- **[Kensaku](https://github.com/yjid/kensaku)**: search your whole computer before you finish typing. 2K+ stars, 25K+ downloads.
+- **[AirDelivery](https://airdelivery.site)**: device to device file transfer, no upload. 300K+ users.
 
-I write about systems, inference, and shipping at [yashjangid.dev](https://yashjangid.dev).
+**Killed on purpose:** [Cobbic](https://yashjangid.dev/blog/i-shut-cobbic-down), a realtime social app that got 10K+ users before I pulled the plug.
 
-[site](https://yashjangid.dev) · [x](https://x.com/imgochi) · [linkedin](https://www.linkedin.com/in/yashjid) · [email](mailto:realyashjangid@gmail.com)
+40 public repos. Four that matter. The other 36 are how I got here.
 
-<p align="center">
-  <img src="image.png" width="100%" alt="Kensaku" />
-</p>
+[yashjangid.dev](https://yashjangid.dev) · [x](https://x.com/imgochi) · [linkedin](https://www.linkedin.com/in/yashjid) · [email](mailto:realyashjangid@gmail.com)
 
-<!-- hidden visitor tracker -->
-<img src="https://komarev.com/ghpvc/?username=yjid" width="1" height="1" alt="" />
+![Kensaku](image.png)
