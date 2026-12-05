@@ -1,20 +1,15 @@
-I build things. Sometimes they work. Sometimes they become products.
+### Yash Jangid
 
-Currently building **[Kensaku](https://github.com/yjid/kensaku)**
+Software engineer. I build tools, backend systems, and AI.
 
-Also: **[Captos](https://captos.pro)** (AI video), **[AirDelivery](https://airdelivery.site)** (P2P file transfer, 300k+ visitors).
+**Now:** building [Captos](https://captos.pro), an AI video editor.
 
-[yashjangid.dev](https://yashjangid.dev) · [blog](https://yashjangid.dev/blog) · [x](https://x.com/imgochi) · [linkedin](https://www.linkedin.com/in/yashjid)
+**Before:** [Kensaku](https://github.com/yjid/kensaku) (2K+ stars, 25K+ downloads), [AirDelivery](https://airdelivery.site) (300K+ users), [Cobbic](https://yashjangid.dev/blog/i-shut-cobbic-down) (10K+ users, shut down on purpose).
 
-Broke something? Open an issue. Want to build something? Hit me up. I like connecting and working with people. No bullshit.
+I write about systems, inference, and shipping at [yashjangid.dev](https://yashjangid.dev).
 
-<p align="center">
-  <a href="https://hub.xerj.org/contributors/yjid"><img src="https://hub.xerj.org/contributors/yjid/badge.svg" alt="XERJ Corpus Hub Contributor" /></a>
-</p>
+[site](https://yashjangid.dev) · [x](https://x.com/imgochi) · [linkedin](https://www.linkedin.com/in/yashjid) · [email](mailto:realyashjangid@gmail.com)
 
 <p align="center">
-  <img src="image.png" width="100%" alt="kensaku" />
+  <img src="image.png" width="100%" alt="Kensaku" />
 </p>
-
-<!-- hidden visitor tracker -->
-<img src="https://komarev.com/ghpvc/?username=yjid" width="1" height="1" alt="" />
