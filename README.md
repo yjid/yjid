@@ -1,3 +1,5 @@
+Software engineer. Building Captos, an AI video editor. Shipped Kensaku (2K+ stars, 25K+ downloads) and AirDelivery (300K+ users). aka Gochi.
+
 **[Captos](https://captos.pro)** is an AI video editor. [Give it a try.](https://captos.pro)
 
 **[Kensaku](https://github.com/yjid/kensaku)** is local search for your whole computer.
