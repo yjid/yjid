@@ -1,6 +1,6 @@
 aka Gochi.
 
-**[Captos](https://captos.pro)** is an AI video editor. [Give it a try.](https://captos.pro)
+**[Captos](https://captos.pro)** is an AI video editor. Give it a try.
 
 **[Kensaku](https://github.com/yjid/kensaku)** is local search for your whole computer.
 **[AirDelivery](https://airdelivery.site)** is peer-to-peer file transfer, no upload needed.
