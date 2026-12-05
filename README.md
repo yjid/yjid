@@ -13,3 +13,6 @@ I write about systems, inference, and shipping at [yashjangid.dev](https://yashj
 <p align="center">
   <img src="image.png" width="100%" alt="Kensaku" />
 </p>
+
+<!-- hidden visitor tracker -->
+<img src="https://komarev.com/ghpvc/?username=yjid" width="1" height="1" alt="" />
